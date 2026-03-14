@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 217 91% 60%;
+    --radius: 0.75rem;
+
+    --chart-1: 217 91% 60%;
+    --chart-2: 160 84% 39%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 0 84% 60%;
+    --chart-5: 262 83% 58%;
+
+    --vis-neutral: 215 16% 72%;
+    --vis-primary: 217 91% 60%;
+    --vis-highlight: 25 95% 53%;
+    --vis-grid: 214 32% 93%;
+    --vis-axis: 215 16% 57%;
+
+    --insight-high: 0 84% 60%;
+    --insight-medium: 38 92% 50%;
+    --insight-low: 217 91% 60%;
+    --insight-spike: 160 84% 39%;
+    --insight-drop: 0 84% 60%;
+    --insight-trend: 217 91% 60%;
+    --insight-volatility: 262 83% 58%;
+    --insight-outlier: 38 92% 50%;
+    --insight-relationship: 280 68% 55%;
+
+    --font-display: 'Inter', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --dashboard-density: 1;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222 20% 7%;
+    --foreground: 210 40% 96%;
+    --card: 222 18% 11%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 18% 11%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 16% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 222 16% 16%;
+    --muted-foreground: 215 20% 55%;
+    --accent: 222 16% 18%;
+    --accent-foreground: 210 40% 96%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 222 14% 18%;
+    --input: 222 14% 18%;
+    --ring: 217 91% 60%;
+
+    --chart-1: 217 91% 65%;
+    --chart-2: 160 84% 50%;
+    --chart-3: 38 92% 58%;
+    --chart-4: 0 84% 62%;
+    --chart-5: 262 83% 65%;
+
+    --vis-neutral: 215 16% 45%;
+    --vis-primary: 217 91% 65%;
+    --vis-highlight: 25 95% 58%;
+    --vis-grid: 222 14% 18%;
+    --vis-axis: 215 16% 50%;
+
+    --font-display: 'DM Sans', system-ui, sans-serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --dashboard-density: 0.95;
+
+    --sidebar-background: 222 20% 7%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 16% 14%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 222 14% 18%;
+    --sidebar-ring: 217 91% 60%;
+  }
+
+  .professional {
+    --background: 220 16% 10%;
+    --foreground: 220 13% 93%;
+    --card: 220 16% 13%;
+    --card-foreground: 220 13% 93%;
+    --popover: 220 16% 13%;
+    --popover-foreground: 220 13% 93%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 220 16% 8%;
+    --secondary: 220 14% 18%;
+    --secondary-foreground: 220 13% 85%;
+    --muted: 220 14% 18%;
+    --muted-foreground: 220 10% 50%;
+    --accent: 220 14% 20%;
+    --accent-foreground: 220 13% 93%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 12% 20%;
+    --input: 220 12% 20%;
+    --ring: 199 89% 48%;
+
+    --chart-1: 199 89% 48%;
+    --chart-2: 172 66% 50%;
+    --chart-3: 45 93% 58%;
+    --chart-4: 0 84% 60%;
+    --chart-5: 280 68% 60%;
+
+    --vis-neutral: 220 10% 42%;
+    --vis-primary: 199 89% 48%;
+    --vis-highlight: 45 93% 58%;
+    --vis-grid: 220 12% 20%;
+    --vis-axis: 220 10% 50%;
+
+    --font-display: 'DM Sans', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --dashboard-density: 0.9;
+
+    --sidebar-background: 220 16% 8%;
+    --sidebar-foreground: 220 13% 93%;
+    --sidebar-primary: 199 89% 48%;
+    --sidebar-primary-foreground: 220 16% 8%;
+    --sidebar-accent: 220 14% 16%;
+    --sidebar-accent-foreground: 220 13% 93%;
+    --sidebar-border: 220 12% 20%;
+    --sidebar-ring: 199 89% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}

@@ -1,0 +1,2 @@
+[functions.data-chat]
+verify_jwt = false
